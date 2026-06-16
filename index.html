@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carregando Prontuário...</title>
+  
+  <!-- Redirecionamento instantâneo por Meta Tag -->
+  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbwjWICqzzJc2u30nft2Fy0ZPl2eQ6YdvOCe5U65iZRc8sjGsaxLn9HPsjKheXb2Uaob/exec">
+  
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #0077b6;
+    }
+    .loader-container { text-align: center; }
+    .spinner {
+      border: 4px solid rgba(0, 119, 182, 0.1);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border-left-color: #0077b6;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 15px;
+    }
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+
+  <div class="loader-container">
+    <div class="spinner"></div>
+    <p>Redirecionando para o sistema seguro...</p>
+    <!-- Link alternativo caso o navegador bloqueie o redirecionamento automático -->
+    <small><a href="https://script.google.com/macros/s/AKfycbwjWICqzzJc2u30nft2Fy0ZPl2eQ6YdvOCe5U65iZRc8sjGsaxLn9HPsjKheXb2Uaob/exec" style="color: #64748b;">Clique aqui se não for redirecionado</a></small>
+  </div>
+
+  <script>
+    // Segunda camada de segurança: Redirecionamento via JavaScript
+    window.location.href = "https://script.google.com/macros/s/AKfycbwjWICqzzJc2u30nft2Fy0ZPl2eQ6YdvOCe5U65iZRc8sjGsaxLn9HPsjKheXb2Uaob/exec";
+  </script>
+</body>
+</html>
